@@ -45,12 +45,12 @@ export const client = {
     { before: "/images/drive-before.jpg", after: "/images/drive-after.jpg", label: "Driveway" },
   ] as { before: string; after: string; label: string }[],
   reviews: [
-    { name: "Sarah M.", rating: 5, text: "Absolutely fantastic work. Professional from start to finish. Couldn't recommend more highly.", date: "2 weeks ago", badge: "Local Guide" },
-    { name: "James T.", rating: 5, text: "Brilliant job. They understood exactly what we wanted and delivered beyond expectations.", date: "1 month ago" },
-    { name: "Karen D.", rating: 5, text: "Best in the area. Transformed our garden into something we're genuinely proud of.", date: "3 weeks ago", badge: "Local Guide" },
-    { name: "David R.", rating: 5, text: "From consultation to completion, everything was handled professionally. Fair pricing throughout.", date: "2 months ago" },
-    { name: "Emma W.", rating: 5, text: "Beautiful results. They delivered exactly what we asked for with a stunning finish.", date: "1 month ago" },
-    { name: "Paul H.", rating: 5, text: "Outstanding quality. Neighbours keep stopping to compliment the work. Highly recommended.", date: "3 weeks ago", badge: "Local Guide" },
+    { name: "Beverley Kay", rating: 5, text: "Amazing job done by Matt professional, friendly nothing too much trouble. Delivered what was promised, highly recommend to anyone.", date: "3 weeks ago", badge: "Local Guide" },
+    { name: "Susan Edwards", rating: 5, text: "Matthew did a great job of laying a new patio area and steps.  Some days the weather was terrible but he still turned up every day to assess the conditions and the job still ran on schedule. He sorted out the drainage and gave ideas on how to blend the new area in with the existing garden. Highly recommend.", date: "2 months ago" },
+    { name: "Margaret Pearsall", rating: 5, text: "After trying to get someone to regrout my patio along with securing some coping stones replacing a couple of bricks on my property repairing my drive and jet washing  I couldn't be happier with the work Matt and Wil have done for me. As soon as I got in touch with Matt he gave me a date to visit and do a quote. He kept me updated with when he was available to start the work. Both Matt and Wil are excellent workers as when the work began they never stopped. I would highly recommend them. In the past I've had a number of tradesman who have let me down and so I was more than pleased to come across someone who  kept to their word. Everywhere was left clean and tidy and because my windows got splashed Matt cleaned them for me. What more can you want?🙂", date: "6 months ago" },
+    { name: "BARRY SHUFFLEBOTHAM", rating: 5, text: "I would like to recommend MATTHEW RICHARDS  (GARDEN AND DRIVEWAYS) His advice planning  and attention  to detail in carrying out the new patio and refurbishment  of our block concrete drive has been excellent                                              Barry  Shufflebotham", date: "10 months ago" },
+    { name: "Peter Rhodes", rating: 5, text: "It was a pleasure having Matt working for me. He has made a superb job of high pressure hosing and repointing my patio and putting in a much needed drain. I thoroughly recommend him.", date: "10 months ago" },
+    { name: "Sarah Payne", rating: 5, text: "A fabulous job repointing and cleaning up our Indian stone patio.  They then put a high quality resin on and it looks like new. All the lads worked really hard and left the place clean and tidy.", date: "11 months ago" },
   ] as { name: string; rating: number; text: string; date: string; badge?: string }[],
   seo: {
     title: "Garden and Driveways | Professional Driveway Contractor in Newcastle",
